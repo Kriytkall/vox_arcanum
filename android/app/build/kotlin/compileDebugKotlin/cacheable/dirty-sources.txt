@@ -1,0 +1,1 @@
+C:\Users\luisf\Documents\Codes\Flutter\vox_arcanum - Copia\android\app\src\main\kotlin\com\example\vox_arcanum\MainActivity.kt

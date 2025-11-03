@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "743495831459",
+    "firebase_url": "https://vox-arcanum-2ffdc-default-rtdb.firebaseio.com",
+    "project_id": "vox-arcanum-2ffdc",
+    "storage_bucket": "vox-arcanum-2ffdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743495831459:android:c7e22b2bf4182151a65416",
+        "android_client_info": {
+          "package_name": "com.example.vox_arcanum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI_AHcsfsrCpfoaRVZT_F7uFG2_XN6Dxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
